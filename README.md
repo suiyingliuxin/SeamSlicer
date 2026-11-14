@@ -88,3 +88,16 @@ python tools/get_evaluation.py --config data/get_evaluation.yaml
 
 This command would generate `./data/output/evaluation`.
 
+## Citation
+
+If you find this project useful, please consider giving this repository a ⭐ star. If you use our work in your research, please cite:
+
+```bibtex
+@inproceedings{liu2026speech,
+  title={Speech-Aware Multimodal Video Slicing for Automated Video Trimming},
+  author={Liu, Yandong and Yang, Yutao and Dong, Shengjiao and Zhang, Wenqiang and Li, Xiang and Yu, Mengli and Chen, Zhaomin and Yang, Lingfeng},
+  booktitle={Proceedings of the 34th ACM International Conference on Multimedia},
+  pages={6747--6755},
+  year={2026}
+}
+```
